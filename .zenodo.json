@@ -1,0 +1,31 @@
+{
+  "title": "Sharp All-Index Conditional Fixed-Ground Ratio Envelope and Boundary Phase Transition for 1D Mixed Dirichlet-Robin Schrödinger Operators",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/mixed-dirichlet-robin-conditional-ratio-envelope",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Consider the one-dimensional Schrödinger operator H_V u = -u'' + V(x)u on [0,1] with nonnegative potential V in L^1([0,1]), Dirichlet condition u(0) = 0, and Robin condition u'(1) + alpha u(1) = 0 for alpha &gt; -1. Using a direct Carathéodory L^1 stopped-Prüfer proof with equality characterization, we establish the sharp all-index conditional fixed-ground ratio envelope r_j(k; b) &gt; 2j - 1 for negative Robin coupling alpha = -b in (-1, 0), show asymptotic sharpness via convex left-wall ramps A(a - x)_+ for every k &gt; k_free(-b), and resolve the exact boundary phase transition across alpha &gt;= 0 where the supremum freezes at (2j - 1)^2 through all finite alpha &gt; 0 before dropping discontinuously to j^2 at alpha = +infty.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "eigenvalue ratios",
+    "Schrödinger operator",
+    "Dirichlet-Robin boundary conditions",
+    "Prüfer phase",
+    "convex potentials",
+    "boundary phase transition"
+  ],
+  "language": "eng"
+}

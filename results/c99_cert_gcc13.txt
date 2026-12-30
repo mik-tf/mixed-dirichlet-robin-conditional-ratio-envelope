@@ -1,0 +1,40 @@
+=== compiler ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+=== ldd (libm check) ===
+	linux-vdso.so.1 (0x00007ffcde1d0000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007e9f27200000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007e9f275f8000)
+=== FMA check ===
+0
+=== O0 ===
+C99 zero-libm exact rational certificate:
+  pi enclosure in (3.14159265, 22/7): PASS (Machin 6/7-term)
+  b = pi/(2*sqrt(3)) < 1 via 22^2=484 < 12*7^2=588: PASS
+  sqrt(3) Pell bracket [32592/18817, 18817/10864]: PASS
+  r = 3 strictly rejected (G_3_hi < 0): PASS
+  r_L = 437469/100000 => G_L_hi < 0: PASS
+  r_R = 43747/10000 => G_R_lo > 0: PASS
+  bracket width = 1/100000 < 1/10000: PASS
+CERTIFIED PASS
+=== O2 ===
+C99 zero-libm exact rational certificate:
+  pi enclosure in (3.14159265, 22/7): PASS (Machin 6/7-term)
+  b = pi/(2*sqrt(3)) < 1 via 22^2=484 < 12*7^2=588: PASS
+  sqrt(3) Pell bracket [32592/18817, 18817/10864]: PASS
+  r = 3 strictly rejected (G_3_hi < 0): PASS
+  r_L = 437469/100000 => G_L_hi < 0: PASS
+  r_R = 43747/10000 => G_R_lo > 0: PASS
+  bracket width = 1/100000 < 1/10000: PASS
+CERTIFIED PASS
+=== UBSan ===
+C99 zero-libm exact rational certificate:
+  pi enclosure in (3.14159265, 22/7): PASS (Machin 6/7-term)
+  b = pi/(2*sqrt(3)) < 1 via 22^2=484 < 12*7^2=588: PASS
+  sqrt(3) Pell bracket [32592/18817, 18817/10864]: PASS
+  r = 3 strictly rejected (G_3_hi < 0): PASS
+  r_L = 437469/100000 => G_L_hi < 0: PASS
+  r_R = 43747/10000 => G_R_lo > 0: PASS
+  bracket width = 1/100000 < 1/10000: PASS
+CERTIFIED PASS
+=== selftest ===
+SELFTEST PASS: 1 clean control passed; 4/4 sabotaged mutants rejected.

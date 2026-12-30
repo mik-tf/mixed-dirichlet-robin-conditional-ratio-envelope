@@ -1,0 +1,14 @@
+=== C99 zero-libm 3-way parity (-O0 == -O2 == UBSan) ===
+FMA=0 (objdump -d checked)
+-O0 == -O2 (sha256=8640baf4ca9783d19d96a10bb60437512a64073e42641237d1f7a933a2a2b076)
+C99 zero-libm exact rational certificate:
+  pi enclosure in (3.14159265, 22/7): PASS (Machin 6/7-term)
+  b = pi/(2*sqrt(3)) < 1 via 22^2=484 < 12*7^2=588: PASS
+  sqrt(3) Pell bracket [32592/18817, 18817/10864]: PASS
+  r = 3 strictly rejected (G_3_hi < 0): PASS
+  r_L = 437469/100000 => G_L_hi < 0: PASS
+  r_R = 43747/10000 => G_R_lo > 0: PASS
+  bracket width = 1/100000 < 1/10000: PASS
+CERTIFIED PASS
+SELFTEST PASS: 1 clean control passed; 4/4 sabotaged mutants rejected.
+SELFTEST PASS: 1 clean control passed; 4/4 sabotaged mutants rejected.

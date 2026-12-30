@@ -1,0 +1,20 @@
+=== lean --version ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== lake build MixedDR ===
+⚠ [18250/18252] Replayed MixedDR
+warning: MixedDR.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18252] Ran MixedDR:irArts
+warning: MixedDR.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+=== AxiomsCheck ===
+'MixedDR.stopped_sine_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.stopped_sine_domination_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.prufer_subsolution_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.envelope_G_at_2j_sub_1_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.envelope_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.envelope_strict_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.residual_length_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.envelope_limit_at_infty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedDR.phase_transition_alpha_pos_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker MixedDR ===
+leanchecker exit: 0
