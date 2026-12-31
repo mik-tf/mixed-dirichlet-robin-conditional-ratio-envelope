@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. Research paper.
+Version 1.0.1, 2026-12-31. Research paper.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822392.svg)](https://doi.org/10.5281/zenodo.25822392)
+
+Archived at [doi:10.5281/zenodo.25822392](https://doi.org/10.5281/zenodo.25822392).
 
 For the one-dimensional Schrödinger operator `-u'' + V(x) u = lambda u` on `[0, 1]` with nonnegative `L^1` potential `V >= 0`, Dirichlet condition `u(0) = 0`, and Robin condition `u'(1) + alpha u(1) = 0` (`alpha > -1`), this research paper establishes the sharp all-index fixed-ground ratio envelope for negative coupling `alpha = -b in (-1, 0)` and the boundary phase transition across `alpha >= 0`.
 
@@ -37,7 +41,7 @@ make lean       # needs elan; builds MixedDR and runs leanchecker
 
 ## Cite as
 
-Michaël Perreault, *Sharp All-Index Conditional Fixed-Ground Ratio Envelope and Boundary Phase Transition for 1D Mixed Dirichlet-Robin Schrödinger Operators*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp All-Index Conditional Fixed-Ground Ratio Envelope and Boundary Phase Transition for 1D Mixed Dirichlet-Robin Schrödinger Operators*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

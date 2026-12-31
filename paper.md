@@ -2,7 +2,7 @@
 title: "Sharp All-Index Conditional Fixed-Ground Ratio Envelope and Boundary Phase Transition for 1D Mixed Dirichlet-Robin Schrödinger Operators"
 description: "For one-dimensional Schrödinger operators with nonnegative L1 potentials, Dirichlet left endpoint, and Robin right endpoint u'(1)+alpha u(1)=0, we prove the sharp all-index fixed-ground ratio envelope for alpha in (-1,0) via non-integer stopped Prüfer phases and convex-wall compactness, and establish the phase transition at alpha=0."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 34C10, 47E05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822392](https://doi.org/10.5281/zenodo.25822392). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -459,7 +459,7 @@ For one-dimensional Schrödinger operators $-u'' + V u$ with nonnegative $L^1$ p
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 project (`lean/`), verification and figure scripts plus the zero-libm C99 certifier (`code/`), archived outputs (`results/`), figure assets in `figures/`, and companion introduction (`intro/`). Scripts use Python 3 (NumPy, mpmath, Matplotlib) and GCC (`-std=c99`): `make check` runs numerical verification, `make c99` builds and runs the three-way C99 parity and sabotage checks, `make figures` redraws all three figures, `make pdf` builds both PDFs, and `make lean` builds and checks Lean 4 (`elan`). The code and data are archived at https://github.com/mik-tf/mixed-dirichlet-robin-conditional-ratio-envelope; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 project (`lean/`), verification and figure scripts plus the zero-libm C99 certifier (`code/`), archived outputs (`results/`), figure assets in `figures/`, and companion introduction (`intro/`). Scripts use Python 3 (NumPy, mpmath, Matplotlib) and GCC (`-std=c99`): `make check` runs numerical verification, `make c99` builds and runs the three-way C99 parity and sabotage checks, `make figures` redraws all three figures, `make pdf` builds both PDFs, and `make lean` builds and checks Lean 4 (`elan`). The code and data are archived at https://github.com/mik-tf/mixed-dirichlet-robin-conditional-ratio-envelope (DOI: 10.5281/zenodo.25822392).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
